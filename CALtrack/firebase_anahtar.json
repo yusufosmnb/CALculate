@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "caltrack-7b169",
+  "private_key_id": "fd96cba96fa2f5aab5d23dc2c83aef410f490507",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCxPN0IqLBBPzi9\nKH7gwlVTYKLcpAx6ef7xOxHLoVgxaL2oMKTC4Q5yRxbpHxQyKqg1GieAC0aW6MX8\n5FA05Z/lJsDuyp2kjqJ/0dciFNp07PR/81JSzI7olk7pTNR/s2IBq6/7qLJrF29k\nxaQ5pgalnxNAblMDI4B6WT1zbS9mJRJRL2gsbL6zEKLA0/TY4Fy3FqTmJ4qB5cuE\nCZVHBrpYQy5haIpaJfj/We9ZuYDlviiI67VPYS8pvac1DyEP42lgQRUas1PL4MiO\n0CjqQJSf5HULdx9maNMBWRjJd/169nxbosgRghXiC7z8xgD8/weiHi7CDkJC4qaD\n5E8JJMRlAgMBAAECggEADfk9eARMuSgx4gACWNgZgBRbYsfwT+u0ZPKCSaqz2Flo\nsoz7QH4b9HiUXtbbccUZM+6W9Kpu61D44yJhDHqaK6ftiCYjXaj9ONSjgIViX9ua\nv0fA0tRb5AyNtikfi93puTX/DvlS78yONMS8WOs1FPPAwdCw7MtswrisdqBCH2xl\nGlGBodzblP/SDhIrNmOA+QTDpObhL+VVcEkS4hrje2ehSPsTy2mM4pedDysv8FuT\nIJO0s7G8cCjU8/qiaZNGYGF8YHE4Py74Y/77Kgcqyt2bcHVwv+EK/nCWrSOcRga/\n1dGJPJlkBg5DF7LRTMXOzBprn5uZs08qAv1EHkdGwQKBgQDoAyGHBQTZhIvjoPSj\nNiZsvQfNE1Pr2WTI2Do6knDpqWU2Nfi0iaBGoK8KI6VRn+qXXosMQtzwkl1KZzTh\nfZTsm+lbuYQcKiDPzVABxse0q+pPcGtefEQ/eIM9Elw3Ml2xoznczVGYgoplHqXt\nZdJHMSurjk4DSSXC4J74FvEeFQKBgQDDj/f7pG8B+Xw43MbtuZSpWViunlUTsfD3\nS2tQcNGWTebNxz0QAYFfIHaxJmkM3IR4CeJbGDAC2FEY1mUN92TvCQTlhyfzF0Kk\nuphsDjNr3fWS2XqTapME0gjI831oXSguuVUygXIbM7Fxu3K3zbf+uVJyDuDU2q4C\nfzAtspDxEQKBgQDG/yB7oVdmheRCKiSJ9IEClSOixqgdS0nBZoyS/lWwZGV2GNan\nar+4tEtN5AMAvqvEhwe2TYcZJEC1902I9mCMjLGbxcPFMHESKuQrkeZqVWXUGvVM\nhkM3OVM/R4cmpKFuIjUX6FbK+3RehOoGc2XnQApXy+ens86alnRjD7JhfQKBgFGi\n4eRcajKq0R5zm19VnydqssiCNAW6vFqfUzcLQZK7BmRUjbsGxdjOFn4xCJ1j2LC7\nf5CDclddsczqgtjns2zNmQuv9g9WYG2fr008SF75EzCwNKkhTiou+5fXfTx51vJa\nT6R7wQR1+db+Zw8vg2WEO1R9vYFdoFJOgfAxoKvhAoGAS4a3NA5mx/AUpNaBf8LF\n8yYSF7cAFaXZyBc+ge7Q3/0TfWGzll+30fNe5CxazP/+qtdny3EzMX3K5u6Kf1Um\nUwKAq0igNHu4Bww7w8Jfwkp3SvAcB9hsEPSDEegg+rsT+kzndSV0d537hOY4Syla\nMJOg0CBPTzgZAKbgwJP1VN4=\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@caltrack-7b169.iam.gserviceaccount.com",
+  "client_id": "102415820510460800044",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40caltrack-7b169.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
